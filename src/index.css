@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Puedes dejar estas reglas extra que hicimos para el scroll abajo de las 3 directivas de Tailwind */
+html { scroll-behavior: smooth; }
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+.hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
